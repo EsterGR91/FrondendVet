@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro | Vet System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+
+      <div class="logo">🐾</div>
+      <h1>Crear cuenta</h1>
+      <p class="subtitle">Vet System</p>
+
+      <div class="input-group">
+        <label>Nombre</label>
+        <input id="name" placeholder="Nombre completo" />
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input id="email" type="email" placeholder="correo@ejemplo.com" />
+      </div>
+
+      <div class="input-group">
+        <label>Contraseña</label>
+        <input id="password" type="password" placeholder="********" />
+      </div>
+
+      <button onclick="register()">Registrar</button>
+
+      <p class="register-link">
+        ¿Ya tienes cuenta?
+        <a href="login.html">Iniciar sesión</a>
+      </p>
+
+    </div>
+  </div>
+
+  <script src="js/register.js"></script>
+</body>
+</html>
