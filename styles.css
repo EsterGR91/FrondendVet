@@ -184,3 +184,110 @@ button:hover {
   color: #6b8f8a;
   font-size: 14px;
 }
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+    height: auto;
+  }
+
+  .login-container {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .login-card {
+    padding: 25px;
+    border-radius: 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 11px;
+  }
+
+  .top-bar {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .top-bar h2 {
+    font-size: 22px;
+  }
+
+  .card {
+    padding: 22px;
+    border-radius: 18px;
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  .logo {
+    font-size: 40px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .input-group label {
+    font-size: 13px;
+  }
+
+  .input-group input {
+    padding: 9px;
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .logout-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .patients-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 15px;
+  }
+
+  .patients-list span {
+    font-size: 13px;
+  }
+}
+
+/* Pantallas grandes */
+@media (min-width: 1200px) {
+  .login-card {
+    padding: 35px;
+  }
+
+  .card {
+    max-width: 800px;
+  }
+}
